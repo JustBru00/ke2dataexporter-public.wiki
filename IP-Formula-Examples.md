@@ -1,5 +1,5 @@
 ### IP Formula Examples
-Fill the in IP Formula field with one of the following options, then click on the Excel button.    
+Fill the in IP Formula field with one of the following options, then click on the "All Data" or "Temp Only" button.    
 •	Single IP (1 arg): 192.198.0.1     
 •	Consecutive IP (3 args): 192.168.0.X 1 200     
 •	Multiple IP (x args): 192.168.0.200 192.168.0.100 192.168.0.201     
