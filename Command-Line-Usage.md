@@ -11,3 +11,6 @@ Command Line Arguments:
 `--exportedFileNameFormat(ExportedFileNameFormat)` - Sets the format for the exported excel files. The program will add .xlsx to the end of the provided format. The following variables are permitted: `%REALDATE%`, `%MONTH%`, `%DAYOFMONTH%`, `%YEAR%`, `%KE2LOCATION%`, `%KE2IP%`. The default format is `%KE2LOCATION_%REALDATE%`.
 
 `--downloadAll()` - If the GUI is disabled this argument will download all data to the exported files. This is equivilent of pressing the "All Data" button in the GUI. This argument will only work if GUI is disabled by `--noGui()`.
+
+### Example Usage
+`java -jar "KE2DataExporter v1.2.jar" --exportFrom(10.0.0.100:X 2000 2010) --noGui() --exportTo(%USERPROFILE%\Downloads)`
