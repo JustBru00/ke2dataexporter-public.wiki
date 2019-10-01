@@ -6,7 +6,7 @@ Command Line Arguments:
 
 `--exportFrom(IpFormulaHere)` - Sets the export ip formula. If the GUI is not disabled then it will fill in the "IP Formula" box in the GUI.     
 
-`--exportTo(FolderLocationHere)` - Sets the export folder location. If the GUI is not disabled then it will fill in the "Export To" box in the GUI.      
+`--exportTo(FolderLocationHere)` - Sets the export folder location. The following variables are permitted: `%USERPROFILE%`, `%DATE%`, `%MONTH`, `%DAYOFMONTH%`, `%YEAR%`. If the GUI is not disabled then it will fill in the "Export To" box in the GUI.      
 
 `--exportedFileNameFormat(ExportedFileNameFormat)` - Sets the format for the exported excel files. The program will add .xlsx to the end of the provided format. The following variables are permitted: `%REALDATE%`, `%MONTH%`, `%DAYOFMONTH%`, `%YEAR%`, `%KE2LOCATION%`, `%KE2IP%`. The default format is `%KE2LOCATION_%REALDATE%`.
 
