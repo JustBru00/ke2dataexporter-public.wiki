@@ -1,7 +1,7 @@
 ### KE2DataExporter Command Line Usage
 This feature requires KE2DataExporter version 1.2 or higher.    
 
-Command Line Arguments:
+Command Line Arguments:      
 `--noGui()` - Disables the GUI of KE2DataExporter.
 
 `--exportFrom(IpFormulaHere)` - Sets the export ip formula. If the GUI is not disabled then it will fill in the "IP Formula" box in the GUI.     
