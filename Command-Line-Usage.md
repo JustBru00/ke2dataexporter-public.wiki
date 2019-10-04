@@ -8,7 +8,7 @@ Command Line Arguments:
 
 `--exportTo(FolderLocationHere)` - Sets the export folder location. The following variables are permitted: `%USERPROFILE%`, `%REALDATE%`, `%MONTH%`, `%DAYOFMONTH%`, `%YEAR%`. If the GUI is not disabled then it will fill in the "Export To" box in the GUI.      
 
-`--exportedFileNameFormat(ExportedFileNameFormat)` - Sets the format for the exported excel files. The program will add .xlsx to the end of the provided format. The following variables are permitted: `%REALDATE%`, `%MONTH%`, `%DAYOFMONTH%`, `%YEAR%`, `%KE2LOCATION%`, `%KE2IP%`. The default format is `%KE2LOCATION%_%REALDATE%`.
+`--exportedFileNameFormat(ExportedFileNameFormat)` - Sets the file name format for the exported excel files. The program will add .xlsx to the end of the provided format. The following variables are permitted: `%REALDATE%`, `%MONTH%`, `%DAYOFMONTH%`, `%YEAR%`, `%KE2LOCATION%`, `%KE2IP%`. The default format is `%KE2LOCATION%_%REALDATE%`.
 
 `--downloadAll()` - If the GUI is disabled this argument will download all data to the exported files. This is equivilent of pressing the "All Data" button in the GUI. This argument will only work if GUI is disabled by `--noGui()`.
 
