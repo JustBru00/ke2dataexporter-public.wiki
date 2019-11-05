@@ -14,4 +14,4 @@ Command Line Arguments:
 
 `--debug()` - Enables debug messages.
 ### Example Usage
-`java -jar "KE2DataExporter v1.2.1.jar" --exportFrom(10.0.0.100:X 2000 2010) --noGui() --exportTo(%USERPROFILE%\Downloads)`
+`java -jar "KE2DataExporter.v1.2.1.jar" --exportFrom(10.0.0.100:X 2000 2010) --noGui() --exportTo(%USERPROFILE%\Downloads)`
