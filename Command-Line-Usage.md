@@ -12,5 +12,6 @@ Command Line Arguments:
 
 `--downloadAll()` - If the GUI is disabled this argument will download all data to the exported files. This is equivilent of pressing the "All Data" button in the GUI. This argument will only work if GUI is disabled by `--noGui()`.
 
+`--debug()` - Enables debug messages.
 ### Example Usage
 `java -jar "KE2DataExporter v1.2.jar" --exportFrom(10.0.0.100:X 2000 2010) --noGui() --exportTo(%USERPROFILE%\Downloads)`
