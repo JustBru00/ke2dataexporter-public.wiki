@@ -1,5 +1,5 @@
 ### IP Formula Examples
-Fill in the IP Formula field with one of the following options, then click on the "All Data" or "Temp Only" button.
+Fill in the IP Formula field with one of the following options, then click on the "All Data" button.   
     
 **Single IP (1 arg): `192.168.0.1`**        
 Single IP will download a single KE2s data from the provided IP.     
